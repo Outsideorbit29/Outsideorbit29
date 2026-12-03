@@ -28,6 +28,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   stats:
+    needs: art
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
