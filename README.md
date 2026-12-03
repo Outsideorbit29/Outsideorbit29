@@ -1,7 +1,10 @@
 <!-- ============ CYBERPUNK NEON THEME ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:ff2bd6,100:00f0ff&height=260&section=header&text=ANISH%20KUMAR%20GUPTA&fontSize=50&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Architect&descSize=18&descAlignY=72&fontAlignY=45" />
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="600" alt="animated hello" />
 </p>
+
+<h1 align="center">I'm Anish Kumar Gupta</h1>
+<h3 align="center">Full Stack Engineer • AI Architect</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=false&width=700&height=40&lines=%3E+booting+anish.exe+...;%3E+loading+agentic_ai.module+%E2%9C%94;%3E+loading+rag_pipelines.module+%E2%9C%94;%3E+loading+algo_trading.module+%E2%9C%94;%3E+status%3A+OPEN+TO+WORK+%E2%9A%A1" />
