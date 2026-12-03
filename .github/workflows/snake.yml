@@ -50,3 +50,59 @@ jobs:
           git add profile-summary-card-output/redblack
           git commit -m "Build black & red stats cards" || echo "no changes"
           git push
+
+  art:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate profile graphics
+        run: |
+          python3 - <<'PY'
+          import base64,urllib.request,os,html
+          os.makedirs('assets',exist_ok=True)
+          raw=urllib.request.urlopen('https://github.com/Outsideorbit29.png?size=300').read()
+          mime='image/jpeg' if raw[:2]==b'\xff\xd8' else 'image/png'
+          av=f'data:{mime};base64,'+base64.b64encode(raw).decode()
+          R='#ff1e1e';D='#8b0000'
+          GLOW='<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c0000"/><stop offset="1" stop-color="#050505"/></linearGradient></defs>'
+          F="font-family='Segoe UI,Helvetica,Arial,sans-serif'"
+          NS='xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"'
+          def w(n,s): open(f'assets/{n}.svg','w').write(s)
+          def btn(n,icon,label,wd=170):
+            w(n,f'<svg {NS} width="{wd}" height="60" viewBox="0 0 {wd} 60">{GLOW}<rect x="4" y="4" width="{wd-8}" height="52" rx="12" fill="url(#bg)" stroke="{R}" stroke-width="2" filter="url(#g)"><animate attributeName="stroke-opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/></rect><text x="{wd/2}" y="37" text-anchor="middle" {F} font-size="17" fill="#fff"><tspan fill="{R}" font-weight="800">{icon}</tspan>  {label}</text></svg>')
+          btn('btn-x','𝕏','X / Twitter')
+          btn('btn-linkedin','in','LinkedIn')
+          btn('btn-instagram','◎','Instagram')
+          btn('btn-email','✉','Email')
+          w('btn-logo',f'<svg {NS} width="200" height="60" viewBox="0 0 200 60">{GLOW}<rect x="4" y="4" width="192" height="52" rx="12" fill="url(#bg)" stroke="{R}" stroke-width="2.5" filter="url(#g)"/><g transform="translate(100 30)"><polygon points="0,-21 28,0 0,21 -28,0" fill="{R}" filter="url(#g)"><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;.45;.55;1" dur="5s" repeatCount="indefinite"/></polygon><text y="6" text-anchor="middle" {F} font-size="16" font-weight="900" fill="#0a0a0a">AK</text></g></svg>')
+          lines=["Oh, dark mode?","You're clearly a","real developer! 😎"]
+          tl=''.join(f'<text x="210" y="{122+i*32}" text-anchor="middle" {F} font-size="24" fill="#ffd9d9" opacity="0">{html.escape(l)}<animate attributeName="opacity" from="0" to="1" begin="{0.5+i*0.7}s" dur="0.5s" fill="freeze"/></text>' for i,l in enumerate(lines))
+          w('hero',f'''<svg {NS} width="920" height="370" viewBox="0 0 920 370">{GLOW}<rect width="920" height="370" rx="18" fill="url(#bg)"/>
+          <path d="M66 62 h290 a24 24 0 0 1 24 24 v112 a24 24 0 0 1 -24 24 h-50 l22 40 l-64 -40 h-198 a24 24 0 0 1 -24 -24 v-112 a24 24 0 0 1 24 -24z" fill="#0a0a0a" stroke="{R}" stroke-width="3" filter="url(#g)"/>
+          {tl}
+          <clipPath id="c"><circle cx="680" cy="175" r="122"/></clipPath>
+          <circle cx="680" cy="175" r="152" fill="none" stroke="{D}" stroke-width="2" stroke-dasharray="6 10"><animateTransform attributeName="transform" type="rotate" from="0 680 175" to="360 680 175" dur="22s" repeatCount="indefinite"/></circle>
+          <circle cx="680" cy="175" r="134" fill="none" stroke="{R}" stroke-width="4" filter="url(#g)"><animate attributeName="r" values="132;139;132" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+          <image href="{av}" xlink:href="{av}" x="558" y="53" width="244" height="244" clip-path="url(#c)" preserveAspectRatio="xMidYMid slice"/>
+          <text x="60" y="322" {F} font-size="32" font-weight="800" fill="#fff">Anish Kumar Gupta</text>
+          <text x="60" y="350" {F} font-size="17" fill="{R}">Full Stack Engineer  •  AI Architect  •  Open to work</text>
+          </svg>''')
+          def card(n,title,label,desc,big,s1,s2):
+            d=''.join(f'<tspan x="28" dy="{0 if i==0 else 21}">{html.escape(t)}</tspan>' for i,t in enumerate(desc))
+            w(n,f'''<svg {NS} width="450" height="270" viewBox="0 0 450 270">{GLOW}<rect x="2" y="2" width="446" height="266" rx="16" fill="url(#bg)" stroke="{D}" stroke-width="2"/>
+          <text x="28" y="58" {F} font-size="30" fill="#fff">{title}</text>
+          <rect x="328" y="28" width="94" height="38" rx="6" fill="#0a0a0a" stroke="{R}" stroke-width="2" filter="url(#g)"/><text x="375" y="53" text-anchor="middle" {F} font-size="17" fill="#fff">{label}</text>
+          <text y="96" {F} font-size="15" fill="#c9c9c9">{d}</text>
+          <g filter="url(#g)"><rect x="28" y="168" width="80" height="80" rx="14" fill="{R}"><animate attributeName="opacity" values="1;.65;1" dur="2.5s" repeatCount="indefinite"/></rect><text x="68" y="221" text-anchor="middle" font-size="40">{big}</text></g>
+          <text x="422" y="226" text-anchor="end" {F} font-size="38" font-weight="800" fill="{R}" filter="url(#g)">{s1}</text><text x="422" y="250" text-anchor="end" {F} font-size="14" fill="#aaa">{s2}</text></svg>''')
+          card('card-trading','Trading Hand','Trade',['AI trading assistant with real-time','WebSocket streaming on MT5.','React · Python · MetaTrader5'],'📈','−60%','monitoring time')
+          card('card-dhruv','Dhruv Tara','Learn',['AI e-learning platform with an','automated GPT-4 tutor.','Next.js · FastAPI · PostgreSQL'],'🎓','500+','concurrent students')
+          card('card-risk','AI Risk Analyzer','Analyze',['Volatility forecasting across','equities & crypto.','TensorFlow · scikit-learn · D3.js'],'📊','94%','forecast accuracy')
+          card('card-edgebook','EdgeBook','Journal',['Broker-synced trading journal that','analyses trades, mistakes & sessions.','React · Node.js'],'📓','NEW','rolling out')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "Generate profile graphics" || echo "no changes"
+          git pull --rebase
+          git push
