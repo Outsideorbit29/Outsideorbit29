@@ -1,6 +1,6 @@
 <!-- ============ CYBERPUNK NEON THEME ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:ff2bd6,100:00f0ff&height=260&section=header&text=ANISH%20KUMAR%20GUPTA&fontSize=50&fontColor=ffffff&stroke=00f0ff&strokeWidth=1&animation=twinkling&desc=%3E%3E%20Full%20Stack%20Engineer%20%2F%2F%20AI%20Architect%20%3C%3C&descSize=18&descAlignY=72&fontAlignY=45" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:ff2bd6,100:00f0ff&height=260&section=header&text=ANISH%20KUMAR%20GUPTA&fontSize=50&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Architect&descSize=18&descAlignY=72&fontAlignY=45" />
 </p>
 
 <p align="center">
@@ -102,4 +102,4 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&pause=1000&color=FF2BD6&center=true&width=500&lines=Building+something+bold%3F+Let's+jack+in.+%F0%9F%94%8C" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:ff2bd6,100:0d0221&height=150&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:ff2bd6,100:7a04eb&height=140&section=footer" width="100%" />
