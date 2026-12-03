@@ -14,14 +14,19 @@
   <a href="https://anishkumar.online/api/resume"><img src="https://img.shields.io/badge/RESUME.PDF-0d0221?style=for-the-badge&logo=adobeacrobatreader&logoColor=ff2bd6" /></a>
 </p>
 <p align="center">
+  <a href="https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="44" /></a>
+  <a href="https://instagram.com/k_anish_29"><img src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif" width="44" /></a>
+  <a href="https://x.com/Anish_029"><img src="https://user-images.githubusercontent.com/74038190/235294011-b8074c31-9097-4a65-a594-4151b58743a8.gif" width="44" /></a>
+</p>
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Outsideorbit29&style=flat-square&color=ff2bd6&label=NETRUNNERS+VISITED" />
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00f0ff?style=flat-square&labelColor=0d0221" />
   <img src="https://img.shields.io/badge/LOCATION-INDIA_%F0%9F%87%AE%F0%9F%87%B3-ff2bd6?style=flat-square&labelColor=0d0221" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,100:00f0ff&height=3" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
-## `> whoami`
+## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="34" /> `> whoami`
 
 ```diff
 + Full Stack Engineer & AI Architect  —  B.Tech CSE @ VIT Bhopal
@@ -30,9 +35,19 @@
 - Fun fact: caffeine ☕ in  →  scalable AI systems 🤖 out
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:ff2bd6&height=3" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## `> ls ./arsenal`
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="70" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="70" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="70" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="70" />
+  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="70" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="70" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="70" />
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,python,fastapi,nodejs,express&theme=dark&perline=9" /><br/>
@@ -46,9 +61,9 @@
   <img src="https://img.shields.io/badge/MetaTrader5-0d0221?style=for-the-badge&logo=tradingview&logoColor=00f0ff" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,100:00f0ff&height=3" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
-## `> ./run --featured-projects`
+## <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="34" /> `> ./run --featured-projects`
 
 | | Project | Mission Log | Impact |
 |:-:|---|---|:-:|
@@ -66,9 +81,9 @@
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:ff2bd6&height=3" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
-## `> system.stats()`
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="34" /> `> system.stats()`
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/radical/0-profile-details.svg" />
@@ -86,7 +101,7 @@
   <img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/output/github-snake-neon.svg" alt="snake" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,100:00f0ff&height=3" width="100%" />
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" />
 
 ## `> cat achievements.db`
 
@@ -98,6 +113,7 @@
 ```
 
 <p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="40" /> <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="40" /><br/>
   <b><code>"Scalability is not an afterthought — it's the architecture."</code></b><br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&pause=1000&color=FF2BD6&center=true&width=500&lines=Building+something+bold%3F+Let's+jack+in.+%F0%9F%94%8C" />
 </p>
