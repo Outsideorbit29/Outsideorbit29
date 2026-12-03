@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://x.com/Anish_029"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/btn-x.svg" height="56" /></a>
+  <a href="https://x.com/k_anish_29"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/btn-x.svg" height="56" /></a>
   <a href="https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/btn-linkedin.svg" height="56" /></a>
   <a href="https://anishkumar.online"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/btn-logo.svg" height="56" /></a>
   <a href="https://instagram.com/k_anish_29"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/btn-instagram.svg" height="56" /></a>
