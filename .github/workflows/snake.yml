@@ -96,10 +96,12 @@ jobs:
           <text y="96" {F} font-size="15" fill="#c9c9c9">{d}</text>
           <g filter="url(#g)"><rect x="28" y="168" width="80" height="80" rx="14" fill="{R}"><animate attributeName="opacity" values="1;.65;1" dur="2.5s" repeatCount="indefinite"/></rect><text x="68" y="221" text-anchor="middle" font-size="40">{big}</text></g>
           <text x="422" y="226" text-anchor="end" {F} font-size="38" font-weight="800" fill="{R}" filter="url(#g)">{s1}</text><text x="422" y="250" text-anchor="end" {F} font-size="14" fill="#aaa">{s2}</text></svg>''')
-          card('card-trading','Trading Hand','Trade',['AI trading assistant with real-time','WebSocket streaming on MT5.','React · Python · MetaTrader5'],'📈','−60%','monitoring time')
-          card('card-dhruv','Dhruv Tara','Learn',['AI e-learning platform with an','automated GPT-4 tutor.','Next.js · FastAPI · PostgreSQL'],'🎓','500+','concurrent students')
-          card('card-risk','AI Risk Analyzer','Analyze',['Volatility forecasting across','equities & crypto.','TensorFlow · scikit-learn · D3.js'],'📊','94%','forecast accuracy')
-          card('card-edgebook','EdgeBook','Journal',['Broker-synced trading journal that','analyses trades, mistakes & sessions.','React · Node.js'],'📓','NEW','rolling out')
+          card('card-hardwon','Hardwon','Journal',['AI trading journal synced to your','broker that spots mistakes & habits.','Next.js · TypeScript · Turso · AI SDK'],'📓','LIVE','public rollout')
+          card('card-fraud','Fraud Detection','Detect',['XGBoost + graph neural network that','scores card transactions in real time.','XGBoost · PyTorch Geometric · Kafka'],'🛡️','3.8ms','per transaction')
+          card('card-driving','Driving Perception','Drive',['Camera-only perception that drives','a car in CARLA through ROS2.','YOLO11 · TensorRT · ROS2 · CARLA'],'🚗','4/4','no-collision tests')
+          card('card-alex','Alex','Speak',['Personal voice assistant for Windows','in English, Hindi or a mix.','Faster-Whisper · Claude API · FastAPI'],'🎙️','0.6s','command latency')
+          card('card-trading','Trading Hand','Trade',['Real-time multi-asset portfolio','tracking with an ML trade journal.','React · Node.js · MongoDB · MT5'],'📈','−65%','analysis time')
+          card('card-dhruv','Dhruv Tara','Learn',['Lecture transcription, AI notes','and context-aware Q&A for students.','React · FastAPI · LangChain'],'🎓','200+','students using it')
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
