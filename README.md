@@ -1,169 +1,105 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ============ CYBERPUNK NEON THEME ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Anish%20Kumar%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Architect&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:ff2bd6,100:00f0ff&height=260&section=header&text=ANISH%20KUMAR%20GUPTA&fontSize=50&fontColor=ffffff&stroke=00f0ff&strokeWidth=1&animation=twinkling&desc=%3E%3E%20Full%20Stack%20Engineer%20%2F%2F%20AI%20Architect%20%3C%3C&descSize=18&descAlignY=72&fontAlignY=45" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+products+that+think+%F0%9F%A7%A0;Agentic+AI+%E2%80%A2+RAG+Pipelines+%E2%80%A2+LLM+Apps;Full-Stack%3A+React+%E2%80%A2+Next.js+%E2%80%A2+FastAPI+%E2%80%A2+Node;Algo+trading+%26+real-time+systems+%F0%9F%93%88;Open+to+Full-Stack+%2F+AI+roles+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=false&width=700&height=40&lines=%3E+booting+anish.exe+...;%3E+loading+agentic_ai.module+%E2%9C%94;%3E+loading+rag_pipelines.module+%E2%9C%94;%3E+loading+algo_trading.module+%E2%9C%94;%3E+status%3A+OPEN+TO+WORK+%E2%9A%A1" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Outsideorbit29&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/Outsideorbit29?style=for-the-badge&color=7c3aed&labelColor=1e1b4b" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-22c55e?style=for-the-badge&labelColor=1e1b4b" />
+  <a href="https://anishkumar.online"><img src="https://img.shields.io/badge/%E2%96%B6%20PORTFOLIO-0d0221?style=for-the-badge&logo=googlechrome&logoColor=00f0ff&labelColor=0d0221&color=ff2bd6" /></a>
+  <a href="https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251"><img src="https://img.shields.io/badge/LINKEDIN-0d0221?style=for-the-badge&logo=linkedin&logoColor=00f0ff" /></a>
+  <a href="mailto:anish.grd2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d0221?style=for-the-badge&logo=gmail&logoColor=ff2bd6" /></a>
+  <a href="https://anishkumar.online/api/resume"><img src="https://img.shields.io/badge/RESUME.PDF-0d0221?style=for-the-badge&logo=adobeacrobatreader&logoColor=ff2bd6" /></a>
 </p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:anish.grd2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://anishkumar.online"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://anishkumar.online/api/resume"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Outsideorbit29&style=flat-square&color=ff2bd6&label=NETRUNNERS+VISITED" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00f0ff?style=flat-square&labelColor=0d0221" />
+  <img src="https://img.shields.io/badge/LOCATION-INDIA_%F0%9F%87%AE%F0%9F%87%B3-ff2bd6?style=flat-square&labelColor=0d0221" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,100:00f0ff&height=3" width="100%" />
 
-## 🧠 About Me
+## `> whoami`
 
-
-```ts
-const anish = {
-  role:      "Full Stack Engineer & AI Architect",
-  location:  "Madhya Pradesh, India 🇮🇳",
-  education: "B.Tech CSE @ VIT Bhopal",
-  focus:     ["Agentic AI", "RAG Pipelines", "Scalable Web Apps", "Algo Trading"],
-  openTo:    ["Full-Stack", "AI/ML", "GenAI / Agentic AI", "Remote"],
-  funFact:   "caffeine ☕ → scalable AI systems 🤖",
-};
+```diff
++ Full Stack Engineer & AI Architect  —  B.Tech CSE @ VIT Bhopal
++ I build products that think: agentic AI, RAG pipelines, real-time trading systems
+! Currently: shipping AI products & automations
+- Fun fact: caffeine ☕ in  →  scalable AI systems 🤖 out
 ```
 
-> *"I bridge complex data science and elegant front-end interfaces — building products that think."*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:ff2bd6&height=3" width="100%" />
 
-
----
-
-## ⚡ Tech Stack
+## `> ls ./arsenal`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=7" /><br/>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,postgres,mongodb,redis&perline=7" /><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,docker,aws,git&perline=7" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,python,fastapi,nodejs,express&theme=dark&perline=9" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,tensorflow,pytorch,sklearn,opencv,docker,aws&theme=dark&perline=9" />
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agents-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/MetaTrader5-1e40af?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangChain-0d0221?style=for-the-badge&logo=langchain&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/OpenAI-0d0221?style=for-the-badge&logo=openai&logoColor=ff2bd6" />
+  <img src="https://img.shields.io/badge/RAG-0d0221?style=for-the-badge&logo=databricks&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/AI_Agents-0d0221?style=for-the-badge&logo=probot&logoColor=ff2bd6" />
+  <img src="https://img.shields.io/badge/MetaTrader5-0d0221?style=for-the-badge&logo=tradingview&logoColor=00f0ff" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,100:00f0ff&height=3" width="100%" />
 
-## 🚀 Featured Projects
+## `> ./run --featured-projects`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 Trading Hand
-AI trading assistant with real-time WebSocket streaming — **60% less monitoring time**.
-
-`React` `Python` `MT5` `WebSockets`
-
-[**Live →**](https://anishkumar.online/projects/01)
-</td>
-<td width="50%" valign="top">
-
-### 🎓 Dhruv Tara
-AI e-learning platform serving **500+ concurrent students** with a GPT-4 tutor.
-
-`Next.js` `GPT-4` `FastAPI` `PostgreSQL`
-
-[**Live →**](https://anishkumar.online/projects/02)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 AI Risk Analyzer
-Volatility forecasting across equities & crypto — **94% accuracy**.
-
-`Scikit-learn` `TensorFlow` `D3.js` `React`
-
-[**Live →**](https://anishkumar.online/projects/03)
-</td>
-<td width="50%" valign="top">
-
-### 📓 EdgeBook
-Trading journal that syncs with your broker and analyses trades, mistakes & session behaviour.
-
-`React` `Node.js` `Analytics`
-
-[**Portfolio →**](https://anishkumar.online)
-</td>
-</tr>
-</table>
+| | Project | Mission Log | Impact |
+|:-:|---|---|:-:|
+| ⚡ | [**TRADING HAND**](https://anishkumar.online/projects/01) | AI trading assistant · real-time WebSocket streaming<br/>`React` `Python` `MT5` | **-60%** monitoring time |
+| 🌌 | [**DHRUV TARA**](https://anishkumar.online/projects/02) | AI e-learning platform with a GPT-4 tutor<br/>`Next.js` `FastAPI` `PostgreSQL` | **500+** concurrent students |
+| 📡 | [**AI RISK ANALYZER**](https://anishkumar.online/projects/03) | Volatility forecasting for equities & crypto<br/>`TensorFlow` `Scikit-learn` `D3.js` | **94%** accuracy |
+| 📓 | [**EDGEBOOK**](https://anishkumar.online) | Broker-synced trading journal · mistake & session analytics<br/>`React` `Node.js` | rolling out |
 
 <details>
-<summary><b>🛠️ Work in progress (click to expand)</b></summary>
+<summary><code>> cat ./wip.log</code></summary>
 <br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🚦 AI Traffic Detection | Real-time traffic prediction & anomaly detection | Python · OpenCV · TensorFlow · FastAPI |
-| 🎙️ Video Transcriber | Transcription + AI-generated notes | Whisper · GPT-4 · React · Node.js |
+- 🚦 **AI Traffic Detection** — real-time prediction & anomaly detection · `OpenCV` `TensorFlow` `FastAPI`
+- 🎙️ **Video Transcriber** — transcripts + AI notes · `Whisper` `GPT-4` `Node.js`
 
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:ff2bd6&height=3" width="100%" />
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
-</p>
-<p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="170" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-</p>
-<p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-  <img height="170" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/tokyonight/4-productive-time.svg" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Outsideorbit29&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🏆 Achievements
-
-| 🥇 | Achievement | Year |
-|---|---|---|
-| 🏆 | **Winner** — Stock Overflow ML Competition, Data Science Club VIT Bhopal | 2024 |
-| 🎯 | **Finalist** — EY Techathon 6.0 (Ernst & Young) | 2024 |
-| 📜 | IBM — Generative AI Foundations | 2024 |
-| 📜 | Udemy — Full Stack Software Engineering | 2024 |
-
----
-
-## 🐍 Contribution Snake
+## `> system.stats()`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/output/github-snake.svg" alt="snake" />
-  </picture>
+  <img width="100%" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/radical/0-profile-details.svg" />
 </p>
-
----
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/radical/3-stats.svg" />
+  <img height="165" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/radical/2-most-commit-language.svg" />
+  <img height="165" src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/profile-summary-card-output/radical/4-productive-time.svg" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Outsideorbit29&theme=radical&hide_border=true&background=0d0221&ring=ff2bd6&fire=00f0ff&currStreakLabel=00f0ff" />
+</p>
 
 <p align="center">
-  <i>"Scalability is not an afterthought — it's the architecture."</i><br/>
-  <b>If you're building something bold — let's talk. 🚀</b>
+  <img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/output/github-snake-neon.svg" alt="snake" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2bd6,100:00f0ff&height=3" width="100%" />
+
+## `> cat achievements.db`
+
+```yaml
+2024: 🏆 WINNER    — Stock Overflow ML Competition (Data Science Club, VIT Bhopal)
+2024: 🎯 FINALIST  — EY Techathon 6.0 (Ernst & Young)
+2024: 📜 CERT      — IBM: Generative AI Foundations
+2024: 📜 CERT      — Full Stack Software Engineering (Udemy)
+```
+
+<p align="center">
+  <b><code>"Scalability is not an afterthought — it's the architecture."</code></b><br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=16&pause=1000&color=FF2BD6&center=true&width=500&lines=Building+something+bold%3F+Let's+jack+in.+%F0%9F%94%8C" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:ff2bd6,100:0d0221&height=150&section=footer" width="100%" />
