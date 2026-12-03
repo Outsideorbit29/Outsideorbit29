@@ -1,200 +1,165 @@
-<div align="center">
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Anish%20Kumar%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Architect&descAlignY=58&descSize=18" />
+</p>
 
-<!-- ANIMATED HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a1a2f,100:00303f&height=200&section=header&text=Anish%20Kumar%20Gupta&fontSize=52&fontColor=00f0ff&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20Architect&descSize=20&descAlignY=60&animation=fadeIn" width="100%"/>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+products+that+think+%F0%9F%A7%A0;Agentic+AI+%E2%80%A2+RAG+Pipelines+%E2%80%A2+LLM+Apps;Full-Stack%3A+React+%E2%80%A2+Next.js+%E2%80%A2+FastAPI+%E2%80%A2+Node;Algo+trading+%26+real-time+systems+%F0%9F%93%88;Open+to+Full-Stack+%2F+AI+roles+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-<!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=false&width=700&lines=Building+AI-Powered+Products+%F0%9F%A4%96;Full+Stack+Engineer+%7C+React+%2B+Next.js+%2B+FastAPI;Designing+Agentic+AI+%26+RAG+Systems+%F0%9F%A7%A9;Making+Intelligence+Accessible+%F0%9F%9A%80;Open+to+Exciting+Opportunities+%F0%9F%8C%8D" alt="Typing SVG" />
-</a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Outsideorbit29&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/Outsideorbit29?style=for-the-badge&color=7c3aed&labelColor=1e1b4b" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-22c55e?style=for-the-badge&labelColor=1e1b4b" />
+</p>
 
-<br/>
-
-<!-- SOCIAL BADGES -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-anishkumar.online-0B0F19?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anishkumar.online)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0B0F19?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251)
-[![Email](https://img.shields.io/badge/Email-anish.grd2004@gmail.com-0B0F19?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anish.grd2004@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-Download-0B0F19?style=for-the-badge&logo=googledrive&logoColor=white)](https://anishkumar.online/api/resume)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Outsideorbit29&color=00F0FF&label=Profile+Views&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/Outsideorbit29?label=Followers&style=flat-square&color=00F0FF)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:anish.grd2004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://anishkumar.online"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://anishkumar.online/api/resume"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
+</p>
 
 ---
 
 ## 🧠 About Me
 
-```typescript
+
+```ts
 const anish = {
-  name:       "Anish Kumar Gupta",
-  role:       "Full Stack Engineer & AI Architect",
-  location:   "Madhya Pradesh, India 🇮🇳",
-  education:  "B.Tech CSE @ VIT Bhopal University",
-  focus:      ["Scalable Web Apps", "Agentic AI Systems", "RAG Pipelines", "Cognitive Computing"],
-  building:   "End-to-end products — from pixel-perfect UIs to intelligent, tool-using AI agents",
-  openTo:     ["Full-Stack Roles", "AI/ML Engineering", "GenAI / Agentic AI Roles", "Remote / Relocation"],
-  funFact:    "I turn caffeine into scalable, AI-powered systems ☕→🤖"
+  role:      "Full Stack Engineer & AI Architect",
+  location:  "Madhya Pradesh, India 🇮🇳",
+  education: "B.Tech CSE @ VIT Bhopal",
+  focus:     ["Agentic AI", "RAG Pipelines", "Scalable Web Apps", "Algo Trading"],
+  openTo:    ["Full-Stack", "AI/ML", "GenAI / Agentic AI", "Remote"],
+  funFact:   "caffeine ☕ → scalable AI systems 🤖",
 };
 ```
 
 > *"I bridge complex data science and elegant front-end interfaces — building products that think."*
 
+
 ---
 
 ## ⚡ Tech Stack
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=7" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,postgres,mongodb,redis&perline=7" /><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,docker,aws,git&perline=7" />
+</p>
 
-### 🖥️ Frontend
-![React](https://img.shields.io/badge/React-0B0F19?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0B0F19?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B0F19?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B0F19?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-0B0F19?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-0B0F19?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B0F19?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-0B0F19?style=for-the-badge&logo=three.js&logoColor=white)
-
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-0B0F19?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-0B0F19?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B0F19?style=for-the-badge&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0B0F19?style=for-the-badge&logo=python&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-0B0F19?style=for-the-badge&logo=graphql&logoColor=white)
-
-### 🗄️ Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0F19?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-0B0F19?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-0B0F19?style=for-the-badge&logo=redis&logoColor=white)
-
-### 🤖 AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0B0F19?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0B0F19?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-0B0F19?style=for-the-badge&logo=openai&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-0B0F19?style=for-the-badge&logo=pandas&logoColor=white)
-
-### 🧬 GenAI · Agentic AI · Automation
-![LangChain](https://img.shields.io/badge/LangChain-0B0F19?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0B0F19?style=for-the-badge)
-![CrewAI](https://img.shields.io/badge/CrewAI-0B0F19?style=for-the-badge)
-![AutoGen](https://img.shields.io/badge/AutoGen-0B0F19?style=for-the-badge&logo=microsoft&logoColor=white)
-![Anthropic Claude](https://img.shields.io/badge/Claude_API-0B0F19?style=for-the-badge&logo=anthropic&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B0F19?style=for-the-badge&logo=huggingface&logoColor=black)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0B0F19?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-0B0F19?style=for-the-badge&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-0B0F19?style=for-the-badge&logo=zapier&logoColor=white)
-![Make](https://img.shields.io/badge/Make-0B0F19?style=for-the-badge&logo=make&logoColor=white)
-
-### 🛠️ DevOps & Tools
-![Git](https://img.shields.io/badge/Git-0B0F19?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0B0F19?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-0B0F19?style=for-the-badge&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0B0F19?style=for-the-badge&logo=linux&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-0B0F19?style=for-the-badge&logo=figma&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agents-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/MetaTrader5-1e40af?style=flat-square" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| 🏆 Project | 🔍 Description | ⚙️ Stack | 🔗 |
-|---|---|---|---|
-| **Trading Hand** | AI trading assistant — 60% reduction in monitoring time, real-time WebSocket streaming | React · Python · MetaTrader5 · WebSockets | [Live →](https://anishkumar.online/projects/01) |
-| **Dhruv Tara** | AI e-learning platform for 500+ concurrent students — GPT-4 automated content & tutor | Next.js · GPT-4 · FastAPI · PostgreSQL | [Live →](https://anishkumar.online/projects/02) |
-| **AI Risk Analyzer** | Financial analytics system — 94% accuracy in volatility forecasting across equities & crypto | Scikit-learn · TensorFlow · D3.js · React | [Live →](https://anishkumar.online/projects/03) |
-| **AI Traffic Detection** | Real-time traffic prediction and anomaly detection system using computer vision | Python · OpenCV · TensorFlow · FastAPI | WIP |
-| **Video Transcriber** | Automated video summarization and transcription with AI-generated notes | Whisper · GPT-4 · React · Node.js | WIP |
+### 📈 Trading Hand
+AI trading assistant with real-time WebSocket streaming — **60% less monitoring time**.
 
-</div>
+`React` `Python` `MT5` `WebSockets`
+
+[**Live →**](https://anishkumar.online/projects/01)
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Dhruv Tara
+AI e-learning platform serving **500+ concurrent students** with a GPT-4 tutor.
+
+`Next.js` `GPT-4` `FastAPI` `PostgreSQL`
+
+[**Live →**](https://anishkumar.online/projects/02)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 AI Risk Analyzer
+Volatility forecasting across equities & crypto — **94% accuracy**.
+
+`Scikit-learn` `TensorFlow` `D3.js` `React`
+
+[**Live →**](https://anishkumar.online/projects/03)
+</td>
+<td width="50%" valign="top">
+
+### 📓 EdgeBook
+Trading journal that syncs with your broker and analyses trades, mistakes & session behaviour.
+
+`React` `Node.js` `Analytics`
+
+[**Portfolio →**](https://anishkumar.online)
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🛠️ Work in progress (click to expand)</b></summary>
+<br/>
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🚦 AI Traffic Detection | Real-time traffic prediction & anomaly detection | Python · OpenCV · TensorFlow · FastAPI |
+| 🎙️ Video Transcriber | Transcription + AI-generated notes | Whisper · GPT-4 · React · Node.js |
+
+</details>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Outsideorbit29&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0a14&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Outsideorbit29&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0a0a14&title_color=00f0ff&text_color=c9d1d9"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Outsideorbit29&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Outsideorbit29&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Anish's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Outsideorbit29&theme=tokyonight&bg_color=0a0a14&color=A78BFA&line=7C3AED&point=A78BFA&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Outsideorbit29&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Outsideorbit29&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Outsideorbit29&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Outsideorbit29&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ---
 
 ## 🏆 Achievements
 
-<div align="center">
-
-| 🥇 Achievement | 📅 Year | 🏢 Organization |
+| 🥇 | Achievement | Year |
 |---|---|---|
-| **Winner** — Stock Overflow ML Competition | 2024 | Data Science Club, VIT Bhopal |
-| **Finalist** — EY Techathon 6.0 | 2024 | Ernst & Young (Unstop) |
-| **IBM: Generative AI Foundations** | 2024 | IBM |
-| **Full Stack Software Engineering** | 2024 | Udemy |
-
-</div>
+| 🏆 | **Winner** — Stock Overflow ML Competition, Data Science Club VIT Bhopal | 2024 |
+| 🎯 | **Finalist** — EY Techathon 6.0 (Ernst & Young) | 2024 |
+| 📜 | IBM — Generative AI Foundations | 2024 |
+| 📜 | Udemy — Full Stack Software Engineering | 2024 |
 
 ---
 
-## 💡 Dev Philosophy
+## 🐍 Contribution Snake
 
-<div align="center">
-
-> *"Scalability is not an afterthought — it's the architecture."*
-
-> *"The best AI product is the one the user doesn't notice is AI."*
-
-> *"Code is poetry. Ship it like prose."*
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/output/github-snake.svg" alt="snake" />
+  </picture>
+</p>
 
 ---
 
-## 📬 Let's Connect
+<p align="center">
+  <i>"Scalability is not an afterthought — it's the architecture."</i><br/>
+  <b>If you're building something bold — let's talk. 🚀</b>
+</p>
 
-<div align="center">
-
-I'm actively looking for **Full-Stack**, **AI/ML**, **Agentic AI**, or **Software Architect** roles at **product companies, fintech, or AI startups**.
-
-If you're building something bold — let's talk.
-
-[![Email](https://img.shields.io/badge/Email%20Me-0B0F19?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anish.grd2004@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anish-kumar-gupta-6a9b50251)
-[![Portfolio](https://img.shields.io/badge/Visit%20Portfolio-0B0F19?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anishkumar.online)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a1a2f,100:00303f&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
