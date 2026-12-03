@@ -11,12 +11,16 @@
 </p>
 
 <p align="center">
-  <a href="https://anishkumar.online/projects/01"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-trading.svg" width="49%" alt="Trading Hand" /></a>
-  <a href="https://anishkumar.online/projects/02"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-dhruv.svg" width="49%" alt="Dhruv Tara" /></a>
+  <a href="https://www.anishkumar.online/projects#hardwon"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-hardwon.svg" width="49%" alt="Hardwon" /></a>
+  <a href="https://www.anishkumar.online/projects#fraud-detection-platform"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-fraud.svg" width="49%" alt="Fraud Detection Platform" /></a>
 </p>
 <p align="center">
-  <a href="https://anishkumar.online/projects/03"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-risk.svg" width="49%" alt="AI Risk Analyzer" /></a>
-  <a href="https://anishkumar.online"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-edgebook.svg" width="49%" alt="EdgeBook" /></a>
+  <a href="https://www.anishkumar.online/projects#driving-perception-stack"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-driving.svg" width="49%" alt="Driving Perception Stack" /></a>
+  <a href="https://www.anishkumar.online/projects#alex"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-alex.svg" width="49%" alt="Alex" /></a>
+</p>
+<p align="center">
+  <a href="https://www.anishkumar.online/projects#trading-hand"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-trading.svg" width="49%" alt="Trading Hand" /></a>
+  <a href="https://www.anishkumar.online/projects#dhruv-tara"><img src="https://raw.githubusercontent.com/Outsideorbit29/Outsideorbit29/main/assets/card-dhruv.svg" width="49%" alt="Dhruv Tara" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:ff1e1e,100:000000&height=2" width="100%" />
